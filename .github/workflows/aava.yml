@@ -21,4 +21,4 @@ jobs:
               "brd":"Testing GitHub Action"
             }
           token: ${{ secrets.AAVA_TOKEN }}
-          base-url: "https://aava-int.aava.ai/"
+          base-url: "https://aava-int.aava.ai"
