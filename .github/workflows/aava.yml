@@ -15,7 +15,7 @@ jobs:
         uses: madanvucha12/aava-github-action@main
  
         with:
-          workflow-id: "15654"
+          workflow-id: "24355"
           inputs: |
             {
               "brd":"Testing GitHub Action"
