@@ -15,10 +15,10 @@ jobs:
         uses: madanvucha12/aava-github-action@main
  
         with:
-          workflow-id: "24348"
+          workflow-id: "373"
           inputs: |
             {
               "brd":"Testing GitHub Action"
             }
           token: ${{ secrets.AAVA_TOKEN }}
-          base-url: "https://int-ai.aava.ai"
+          base-url: "https://prod-ai.aava.ai"
